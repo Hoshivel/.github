@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="hv-dark-title hv-dark-desc">
+  <title id="hv-dark-title">Hoshivel — From a Star-Sail to a Sea of Stars.</title>
+  <desc id="hv-dark-desc">Celestial Atlas banner for Hoshivel: the four-pointed Hoshi star with cyan and gold orbital rings beside the Hoshivel wordmark and the Hoshivel star chart.</desc>
+  <style>
+    @media (max-width: 560px) {
+      .hv-micro { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="hv-night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b101d"/>
+      <stop offset="0.58" stop-color="#080b15"/>
+      <stop offset="1" stop-color="#04060d"/>
+    </linearGradient>
+    <linearGradient id="hv-mw" x1="0.1" y1="1" x2="0.9" y2="0">
+      <stop offset="0.22" stop-color="#96b0eb" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#b2c8ff" stop-opacity="0.085"/>
+      <stop offset="0.82" stop-color="#96b0eb" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hv-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dff1fb" stop-opacity="0.46"/>
+      <stop offset="0.55" stop-color="#bfe4f2" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#bfe4f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hv-star" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#e8f6fd"/>
+      <stop offset="1" stop-color="#a9d9ec"/>
+    </linearGradient>
+    <linearGradient id="hv-tail" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#f9e5c4"/>
+      <stop offset="0.48" stop-color="#f0cd94"/>
+      <stop offset="1" stop-color="#c99a54"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Night sky plate -->
+  <rect width="1200" height="300" rx="6" fill="url(#hv-night)"/>
+  <rect width="1200" height="300" rx="6" fill="url(#hv-mw)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="5.5" fill="none" stroke="#b0c6f0" stroke-opacity="0.18"/>
+
+  <!-- Fixed-seed background starfield -->
+  <g fill="#dfe8ff">
+    <circle cx="84" cy="42" r="1.1" opacity="0.38"/>
+    <circle cx="192" cy="46" r="0.8" opacity="0.24"/>
+    <circle cx="318" cy="41" r="1.4" opacity="0.52"/>
+    <circle cx="464" cy="68" r="0.9" opacity="0.28"/>
+    <circle cx="542" cy="46" r="1.6" opacity="0.58"/>
+    <circle cx="628" cy="86" r="1.0" opacity="0.32"/>
+    <circle cx="678" cy="48" r="1.3" opacity="0.44"/>
+    <circle cx="596" cy="168" r="0.9" opacity="0.26"/>
+    <circle cx="658" cy="222" r="1.5" opacity="0.50"/>
+    <circle cx="518" cy="250" r="1.1" opacity="0.35"/>
+    <circle cx="376" cy="256" r="0.8" opacity="0.22"/>
+    <circle cx="142" cy="258" r="1.2" opacity="0.36"/>
+    <circle cx="748" cy="66" r="1.0" opacity="0.34"/>
+    <circle cx="842" cy="70" r="1.4" opacity="0.48"/>
+    <circle cx="914" cy="56" r="0.8" opacity="0.25"/>
+    <circle cx="956" cy="162" r="1.1" opacity="0.34"/>
+    <circle cx="1024" cy="58" r="1.3" opacity="0.46"/>
+    <circle cx="1128" cy="134" r="1.0" opacity="0.32"/>
+    <circle cx="1114" cy="214" r="1.5" opacity="0.54"/>
+    <circle cx="932" cy="252" r="0.9" opacity="0.28"/>
+    <circle cx="764" cy="246" r="1.2" opacity="0.40"/>
+  </g>
+
+  <!-- Copperplate inner hairlines & gold corner ticks -->
+  <line x1="44" y1="28" x2="1156" y2="28" stroke="#b0c6f0" stroke-opacity="0.20"/>
+  <line x1="44" y1="272" x2="1156" y2="272" stroke="#b0c6f0" stroke-opacity="0.20"/>
+  <g fill="none" stroke="#f0cd94" stroke-opacity="0.72" stroke-width="1.5">
+    <path d="M 44 42 L 44 28 L 58 28"/>
+    <path d="M 1142 28 L 1156 28 L 1156 42"/>
+    <path d="M 44 258 L 44 272 L 58 272"/>
+    <path d="M 1142 272 L 1156 272 L 1156 258"/>
+  </g>
+
+  <!-- Left: Brand Identity & Tagline -->
+  <text class="hv-micro" x="68" y="64" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="3.2" fill="#98a5c0">INDEPENDENT GAMES &amp; ORIGINAL WORLDS</text>
+
+  <!-- Hoshivel Mark (four-pointed star + cyan & gold crossing orbits) -->
+  <g transform="translate(60 90) scale(1.26)">
+    <circle cx="32" cy="32" r="16" fill="url(#hv-halo)"/>
+    <circle cx="32" cy="32" r="12.6" fill="none" stroke="#59a0b4" stroke-opacity="0.24"/>
+    <ellipse cx="32" cy="32" rx="13.5" ry="26.5" transform="rotate(24 32 32)" fill="none" stroke="#59a0b4" stroke-width="1.65"/>
+    <ellipse cx="32" cy="32" rx="27" ry="12" transform="rotate(-24 32 32)" fill="none" stroke="#c99a54" stroke-width="1.65"/>
+    <circle cx="26.4" cy="14.7" r="2.2" fill="#59a0b4"/>
+    <circle cx="47.8" cy="16.6" r="2.2" fill="#c99a54"/>
+    <path d="M32 16.4 Q33.6 30.4 46.2 32 Q33.6 33.6 32 47.6 Q30.4 33.6 17.8 32 Q30.4 30.4 32 16.4 Z" fill="url(#hv-star)"/>
+    <circle cx="32" cy="32" r="2" fill="#ffffff"/>
+  </g>
+
+  <!-- Hoshivel Wordmark -->
+  <text x="158" y="154" font-family="Georgia, 'Times New Roman', 'Yu Mincho', 'Noto Serif TC', serif" font-size="70" font-weight="600" letter-spacing="1.5" fill="#eef2fd">Hoshiv<tspan fill="url(#hv-tail)">el</tspan></text>
+
+  <!-- Official Latin Tagline -->
+  <text x="68" y="206" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace" font-size="20" font-weight="600" letter-spacing="1.0" fill="#f0cd94">From a Star-Sail to a Sea of Stars.</text>
+
+  <!-- Coordinate Metadata -->
+  <text class="hv-micro" x="68" y="246" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.8" fill="#7785a3">HOSHIVEL.COM</text>
+
+  <!-- Divider -->
+  <line x1="712" y1="48" x2="712" y2="252" stroke="#b0c6f0" stroke-opacity="0.18" stroke-dasharray="2 7"/>
+
+  <!-- Right: The Hoshivel Star Chart -->
+  <g stroke="#b0c6f0" stroke-opacity="0.15" stroke-dasharray="2 8">
+    <line x1="806" y1="48" x2="806" y2="252"/>
+    <line x1="922" y1="48" x2="922" y2="252"/>
+    <line x1="1038" y1="48" x2="1038" y2="252"/>
+    <line x1="736" y1="96" x2="1140" y2="96"/>
+    <line x1="736" y1="164" x2="1140" y2="164"/>
+    <line x1="736" y1="232" x2="1140" y2="232"/>
+  </g>
+
+  <!-- Constellation path (routed cleanly outside text bounding boxes) -->
+  <polyline points="770,144 828,194 854,244 1020,224 1076,148 996,102 1110,74" fill="none" stroke="#b0c6f0" stroke-opacity="0.34" stroke-width="1.15" stroke-linejoin="round"/>
+  <g fill="#dfe8ff" opacity="0.74">
+    <circle cx="770" cy="144" r="2.5"/>
+    <circle cx="854" cy="244" r="2.3"/>
+    <circle cx="1020" cy="224" r="2.6"/>
+    <circle cx="1076" cy="148" r="2.5"/>
+    <circle cx="1110" cy="74" r="2.5"/>
+  </g>
+
+  <!-- Work Star: HV-01 Shattered Realms -->
+  <g>
+    <circle cx="996" cy="102" r="17.5" fill="#9a8cff" fill-opacity="0.18"/>
+    <circle cx="996" cy="102" r="11" fill="none" stroke="#9a8cff" stroke-opacity="0.70" stroke-width="1.25"/>
+    <path d="M996 94.2 Q997.1 100.9 1003.8 102 Q997.1 103.1 996 109.8 Q994.9 103.1 988.2 102 Q994.9 100.9 996 94.2 Z" fill="#eef2fd"/>
+    <text class="hv-micro" x="972" y="99" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="600" fill="#eef2fd">Shattered Realms</text>
+    <text class="hv-micro" x="972" y="118" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2" fill="#a89bff">HV—01</text>
+  </g>
+
+  <!-- Service Ring: Hoshi ID -->
+  <g>
+    <circle cx="828" cy="194" r="13.5" fill="none" stroke="#6fd6c6" stroke-opacity="0.36" stroke-dasharray="3 4" stroke-width="1.25"/>
+    <circle cx="828" cy="194" r="7.8" fill="#080b15" stroke="#6fd6c6" stroke-opacity="0.80" stroke-width="1.35"/>
+    <circle cx="828" cy="194" r="2.7" fill="#6fd6c6"/>
+    <text class="hv-micro" x="852" y="191" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="600" fill="#cbd5ea">Hoshi ID</text>
+    <text class="hv-micro" x="852" y="209" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#6fd6c6">SERVICE</text>
+  </g>
+</svg>
